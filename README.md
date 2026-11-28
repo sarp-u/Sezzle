@@ -1,44 +1,44 @@
 # Sezzle Calculator
 
-React frontend ve Python backend'den oluşan hesap makinesi uygulaması.
+A calculator application with a React frontend and a Python backend.
 
-## Docker ile çalıştırma
+## Run with Docker
 
-Gereksinim: Docker Desktop (veya Docker Engine ile Compose eklentisi).
+Requirement: Docker Desktop (or Docker Engine with the Compose plugin).
 
-Proje kökünde çalıştırın:
+From the project root, run:
 
 ```bash
 docker compose up --build
 ```
 
-Backend sağlık kontrolü başarılı olduktan sonra frontend başlar. Uygulamayı <http://localhost:8080> adresinde açın. Backend sağlık kontrolüne <http://localhost:3001/health> adresinden erişebilirsiniz.
+The frontend starts after the backend passes its health check. Open the application at <http://localhost:8080>. The backend health check is available at <http://localhost:3001/health>.
 
-Container'ları arka planda çalıştırmak için:
+To run the containers in the background:
 
 ```bash
 docker compose up --build -d
 ```
 
-Logları görüntülemek için:
+To view the logs:
 
 ```bash
 docker compose logs -f
 ```
 
-Uygulamayı durdurmak için:
+To stop the application:
 
 ```bash
 docker compose down
 ```
 
-Port çakışması yaşarsanız önce daha önce başlatılmış proje container'larını durdurun:
+If you encounter a port conflict, first stop any previously started project containers:
 
 ```bash
 docker compose down
 ```
 
-## Docker olmadan çalıştırma
+## Run without Docker
 
 Backend:
 
@@ -47,7 +47,7 @@ cd "Sezzle Backend"
 python3 -m calculator.server
 ```
 
-Başka bir terminalde frontend:
+In another terminal, start the frontend:
 
 ```bash
 cd "Sezzle Frontend"
@@ -55,4 +55,4 @@ npm install
 npm run dev
 ```
 
-Ardından <http://localhost:5173> adresini açın.
+Then open <http://localhost:5173>.

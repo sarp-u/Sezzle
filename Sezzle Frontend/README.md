@@ -277,7 +277,7 @@ docker run --rm -p 8080:80 \
   sezzle-calculator-web
 ```
 
-Frontend ve backend'i birlikte çalıştırmak için proje kökündeki Compose dosyasını kullanın:
+To run the frontend and backend together, use the Compose file in the project root:
 
 ```bash
 cd ..
